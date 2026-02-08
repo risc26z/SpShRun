@@ -1,0 +1,8 @@
+This is a quick test harness intended for running the Sparse 1.4 test
+suite through the SpiceSharp linear algebra package.  It's likely
+only of interest to developers.
+
+Also included is extractsoln.py, which filters the output of the Sparse
+1.4b test program and extracts the solution from its output.  Don't forget
+to run the program with the option "-n largenumber", where largenumber
+is more than the size of the matrix.
